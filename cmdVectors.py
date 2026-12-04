@@ -37,7 +37,7 @@ def dummy():
 
 # Version number of the "app".
 # As opposed to the version number of the "server" which is in fileIO.py
-VER = 'v1.7.21 - 14-Nov-2026'
+VER = 'v1.7.22 - 03-Dec-2026'
 def getVer():
     appVer = VER
     srvVer = fio.VER
@@ -55,7 +55,7 @@ def getHelp(prmLst):
 
     for cmd in cmds:
         try:
-            docStr = vectorDict[cmd]['fun'].__doc__
+            docStr = vectorDict[cmd]['func'].__doc__
 
             if docStr is None:
                 hlpStr += ' No help for command {} yet available.\n'.format(cmd)
