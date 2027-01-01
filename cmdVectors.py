@@ -37,7 +37,7 @@ def dummy():
 
 # Version number of the "app".
 # As opposed to the version number of the "server" which is in fileIO.py
-VER = 'v1.7.22 - 03-Dec-2026'
+VER = 'v1.7.23 - 31-Dec-2026'
 def getVer():
     appVer = VER
     srvVer = fio.VER

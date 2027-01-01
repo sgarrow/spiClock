@@ -350,9 +350,9 @@ def displayPics(prmLst):
 
     dPath     = 'pics'
     allPicLst = sorted(os.listdir(dPath))
-    picLst    = []
+    allPicLst = [ x for x in allPicLst if x.endswith('.jpg') ]
 
-    #print(allPicLst)
+    picLst    = []
     for p in allPicLst:
         img           = Image.open('{}/{}'.format(dPath,p))
         width, height = img.size
@@ -367,7 +367,6 @@ def displayPics(prmLst):
 
     if len(picLst) == 0:
         return [' No pics found.']
-
 
     mpSharedDict, mpSharedDictLock = prmLst[0], prmLst[1]
     rspStr = ut.getActThrds()
